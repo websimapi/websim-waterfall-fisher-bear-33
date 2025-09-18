@@ -1,3 +1,5 @@
+
+```javascript
 import * as THREE from 'three';
 
 const brownMat = new THREE.MeshLambertMaterial({ color: 0x8d5524 });
@@ -31,7 +33,7 @@ export function createBear(type = 'splashy') {
     group.add(createVoxel(0, 1.1, 0.5, 0.5, 0.4, 0.3, accentMat));
     group.add(createVoxel(-0.5, -1, 0, 0.5, 0.5, 0.5, bodyMat));
     group.add(createVoxel(0.5, -1, 0, 0.5, 0.5, 0.5, bodyMat));
-    group.position.set(0, 3.8, 0.8); // Adjusted Z to be more on the log.
+    group.position.set(0, 4.65, 0.8); 
     group.rotation.y = Math.PI;
     group.userData.targetX = 0;
     group.userData.wobbleTimer = 0;
