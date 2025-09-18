@@ -1,5 +1,3 @@
-
-```
 let audioCtx;
 export const sounds = {};
 
@@ -30,3 +28,4 @@ export function playSFX(buffer) {
     source.connect(audioCtx.destination);
     source.start(0);
 }
+
