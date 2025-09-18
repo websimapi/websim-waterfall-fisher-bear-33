@@ -136,9 +136,8 @@ function refreshShowcase() {
     // Bear showcase
     showcaseBear = createBear(playerProgress.selectedBear);
     showcaseBear.name = 'showcase-bear';
-    // position: on the log, but moved to the left and facing the camera
-    showcaseBear.position.set(-2, 4.65, 0.8); 
-    showcaseBear.rotation.set(0, Math.PI, 0); // Face forward (away from waterfall)
+    showcaseBear.position.set(0, 4.65, 0.8);
+    showcaseBear.rotation.set(0, 0, 0);
     scene.add(showcaseBear);
     // Fish showcase
     showcaseFish = createFish(scene, 0, playerProgress.selectedFish);
