@@ -386,7 +386,7 @@ function animate() {
             }
         }
         // Update and resolve fishes
-        const catchZ = -5.8, failZ = -5.4;
+        const catchZ = -0.8, failZ = -0.4;
         for (let i = activeFishes.length - 1; i >= 0; i--) {
             const f = activeFishes[i];
             updateFish(f);
