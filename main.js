@@ -185,8 +185,7 @@ function startGame() {
     bear = createBear(playerProgress.selectedBear);
     scene.add(bear);
 
-    bear.position.set(0, 4, -5);
-    bear.rotation.set(0, Math.PI, 0);
+    bear.position.x = 0;
     updateUIValues({ score: gameState.score, streak: gameState.streak });
     showHUD();
     try { initAudio(); } catch (e) { /* ignore */ }
